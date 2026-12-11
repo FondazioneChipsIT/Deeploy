@@ -1,0 +1,11 @@
+# SPDX-FileCopyrightText: 2026 ETH Zurich and University of Bologna
+#
+# SPDX-License-Identifier: Apache-2.0
+#
+# Commits git blame skips. GitHub reads this file by itself; locally:
+#   git config blame.ignoreRevsFile .git-blame-ignore-revs
+
+# PEP 8 names of functions, methods, attributes and arguments (#227)
+37cd65780ee75effa7a8ce7db958179bdb8c20e3
+# PEP 8 module and package names (#229)
+e15b55b3efa304c1574adda83e60d15feb934e44
